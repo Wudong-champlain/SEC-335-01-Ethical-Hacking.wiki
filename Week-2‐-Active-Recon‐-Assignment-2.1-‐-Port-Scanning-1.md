@@ -1,0 +1,3 @@
+<img width="1255" height="565" alt="{2DE2C594-A1CF-493C-81A8-6055FD6E607F}" src="https://github.com/user-attachments/assets/343c17fd-bc40-46a2-a26d-27bd0ac38dde" />
+ 
+-This command uses bash’s built-in /dev/tcp feature to open a TCP connection to port 80 on the target host. This action triggers a full TCP handshake, allowing the SYN, SYN/ACK, ACK, and connection teardown packets to be observed in Wireshark.
