@@ -5,5 +5,10 @@
 
 
 <img width="456" height="480" alt="{EA85B3F1-4D6E-4A66-8E4F-EBCB74D2863D}" src="https://github.com/user-attachments/assets/1a1a394d-2442-4b67-ac8b-03967f0bde42" />
+<img width="764" height="233" alt="{E72781C0-F4F0-4A73-9F9D-20F317757F3A}" src="https://github.com/user-attachments/assets/533fd85e-3a8b-49f4-9468-30e32f9e3ac0" />
 
 - A list of commonly used TCP ports was created to define which services the scanner should test. Using a port list makes the scan customizable and easier to expand. Also made a script that uses bash’s /dev/tcp feature to test TCP connectivity. It loops through a list of hosts and ports, attempting a short TCP connection to each combination. If the connection succeeds, the host and port are printed in CSV format.
+
+<img width="1162" height="383" alt="{EBE206E2-34B1-44D8-A4D1-DE16BD743F46}" src="https://github.com/user-attachments/assets/18744f89-508c-459e-b5e5-a36d682fd4a5" />
+
+
