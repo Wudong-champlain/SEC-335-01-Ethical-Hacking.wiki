@@ -25,6 +25,7 @@ done"
 
  - Lastly i use a one liner to conduct a namp scan of 10.0.5.2-50 b ad outpid the ip address intp a .txt file similar to what i did for pinf nad fping
 "sudo nmap -sn 10.0.5.2-50 | grep "Nmap scan report for" | awk '{print $5}' > sweep3.txt"
+The "grep "Nmap scan report for" " will only show up when the ip host is up since if the host is down it will not response with this. 
 <img width="809" height="304" alt="{9C5B8F77-A7E0-4C95-906E-05C74AC6D422}" src="https://github.com/user-attachments/assets/04e45d1c-55c0-4b6e-815c-502ce65e9bed" />
 
 - Reflections
