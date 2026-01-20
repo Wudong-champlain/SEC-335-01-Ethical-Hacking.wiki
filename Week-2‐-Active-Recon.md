@@ -14,7 +14,7 @@ done"
 <img width="284" height="231" alt="{A695AC60-1AD6-4B4C-B71A-A70E50609DDC}" src="https://github.com/user-attachments/assets/991e779a-7b55-4315-8364-fad3eedf735b" />
 
 - Fping:
- -For the Fping the command i use to "sudo fping -a -q -g 10.0.5.2 10.0.5.50 > sweep2.txt" This will ping everything form 5.2 to 5.50 nad send the result to "sweep2.txt" nad teh rsult is
+ -For the Fping the command i use to "sudo fping -a -q -g 10.0.5.2 10.0.5.50 > sweep2.txt" This will ping everything form 5.2 to 5.50 nad send the result to "sweep2.txt" and teh result is
 <img width="476" height="279" alt="{A6C5B28F-6BB8-434B-A2A5-D9CA5D34F3A7}" src="https://github.com/user-attachments/assets/21986e61-6fe0-48e9-bfc8-5f744f777a31" />
 
 -Nmap:
@@ -27,5 +27,6 @@ done"
 "sudo nmap -sn 10.0.5.2-50 | grep "Nmap scan report for" | awk '{print $5}' > sweep3.txt"
 <img width="809" height="304" alt="{9C5B8F77-A7E0-4C95-906E-05C74AC6D422}" src="https://github.com/user-attachments/assets/04e45d1c-55c0-4b6e-815c-502ce65e9bed" />
 
-
+- Reflections
+ - never don't fping before so i didn't know what each of the flag does so i had to do a bit of a reacher on each of the function of teh flag so there was some trail and error
 
