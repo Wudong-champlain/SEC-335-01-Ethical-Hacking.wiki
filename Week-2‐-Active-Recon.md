@@ -28,5 +28,5 @@ done"
 <img width="809" height="304" alt="{9C5B8F77-A7E0-4C95-906E-05C74AC6D422}" src="https://github.com/user-attachments/assets/04e45d1c-55c0-4b6e-815c-502ce65e9bed" />
 
 - Reflections
- - never don't fping before so i didn't know what each of the flag does so i had to do a bit of a reacher on each of the function of teh flag so there was some trail and error
+ - never don't fping before so i didn't know what each of the flag does so i had to do a bit of a reacher on each of the function of the flag so there was some trail and error
 
