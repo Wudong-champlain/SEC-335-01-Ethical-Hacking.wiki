@@ -247,8 +247,6 @@ For the Nmap wiki entry, I documented the main commands and flags used in this l
 - **`-A`** → aggressive scan (OS detection, script scanning, traceroute)
 - **Host discovery notes:** why a host can show "up" from ARP even if ICMP ping fails
 
-(Then I linked my wiki page in the submission.)
-
 ---
 
 ## 💡 Deliverable 11 - Reflection
