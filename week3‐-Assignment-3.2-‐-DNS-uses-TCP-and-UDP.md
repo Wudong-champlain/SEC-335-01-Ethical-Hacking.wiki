@@ -50,6 +50,7 @@ sudo nmap -sU -sT -p 53 -sV --reason -T4 10.0.17.2
 53/udp open
 ```
 <img width="624" height="182" alt="image" src="https://github.com/user-attachments/assets/f8d198ca-fb1e-4376-8aa9-c2af203fc8b6" />
+
 This confirmed DNS was listening on both TCP and UDP.
 
 ---
