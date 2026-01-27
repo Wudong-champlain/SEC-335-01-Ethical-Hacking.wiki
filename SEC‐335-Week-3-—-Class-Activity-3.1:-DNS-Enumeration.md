@@ -10,8 +10,8 @@
 
 - [1) GitHub setup from Kali (SSH access so I don't type a password every push)](#1-github-setup-from-kali-ssh-access-so-i-dont-type-a-password-every-push)
 - [2) Deliverable 1 — DNS Enumeration Using Bash (TCP/53 scan)](#2-deliverable-1--dns-enumeration-using-bash-tcp53-scan)
-- [3) DNS Reverse Lookup (single host test)](#3-dns-reverse-lookup-single-host-test)
-- [4) Deliverable 3 — PTR sweep script (dns-resolver.sh)](#4-deliverable-3--ptr-sweep-script-dns-resolversh)
+- [3) DNS Reverse Lookup](#3-dns-reverse-lookup-single-host-test)
+- [4) Deliverable 3 — PTR sweep script](#4-deliverable-3--ptr-sweep-script-dns-resolversh)
 - [5) Deliverable 5 — Find DNS servers using Nmap (TCP/53)](#5-deliverable-5--find-dns-servers-using-nmap-tcp53)
 - [6) Deliverable 6 — Reverse lookups with Nmap (-sL) using a specific DNS server](#6-deliverable-6--reverse-lookups-with-nmap--sl-using-a-specific-dns-server)
 - [7) Zone Transfer demo (zonetransfer.me) + parsing zt.txt](#7-zone-transfer-demo-zonetransferme--parsing-zttxt)
@@ -25,7 +25,7 @@
 
 I pushed my Week 3 scripts to my GitHub repo. At first GitHub kept prompting for a password/token, so I switched my repo from HTTPS to SSH using an SSH key. This let me `git push` without entering credentials every time.
 
-### Commands I used (full sequence)
+### Commands I used
 
 **Start SSH agent**
 ```bash
@@ -60,7 +60,7 @@ git remote set-url origin git@github.com:Wudong-champlain/SEC-335-01-Ethical-Hac
 git remote -v
 ```
 
-**Push using SSH (no password prompt)**
+**Push using SSH**
 ```bash
 git push
 ```
@@ -85,9 +85,8 @@ The scan returned:
 10.0.5.20,53
 ```
 
-(meaning `10.0.5.20` responded on TCP port 53)
 
-### Script used (portscanner2.sh)
+### Script used
 
 Below is the script content I used:
 ```bash
@@ -115,11 +114,11 @@ done
 
 ---
 
-## 3) DNS Reverse Lookup (single host test)
+## 3) DNS Reverse Lookup 
 
 ### What I did
 
-After finding the DNS server (`10.0.5.20`), I used `nslookup` and forced it to query that DNS server. This confirmed PTR records were available.
+After finding the DNS server `10.0.5.20`, I used `nslookup` and forced it to query that DNS server. This confirmed PTR records were available.
 
 ### Command used
 ```bash
@@ -132,7 +131,7 @@ nslookup 10.0.5.21 10.0.5.20
 
 ---
 
-## 4) Deliverable 3 — PTR sweep script (dns-resolver.sh)
+## 4) Deliverable 3 — PTR sweep script
 
 ### What I did
 
@@ -215,7 +214,7 @@ I used an Nmap list scan (`-sL`) and specified the DNS server (`10.0.5.20`) so i
 sudo nmap -sL --dns-servers 10.0.5.20 10.0.5.0/24
 ```
 
-**(Used this for a cleaner hostname/IP list when needed:)**
+**I used this for a cleaner hostname/IP list when needed:**
 ```bash
 sudo nmap -sL --dns-servers 10.0.5.20 10.0.5.0/24 | \
 awk '/Nmap scan report for/ && /\(/ {gsub(/[()]/,""); print $5" "$6}'
@@ -223,18 +222,18 @@ awk '/Nmap scan report for/ && /\(/ {gsub(/[()]/,""); print $5" "$6}'
 
 ---
 
-## 7) Zone Transfer demo (zonetransfer.me) + parsing zt.txt
+## 7) Zone Transfer demo 'zonetransfer.me' + parsing zt.txt
 
 ### What I did
 
 I demonstrated a successful zone transfer using `zonetransfer.me` (an intentionally vulnerable demo zone). I pulled the NS records, performed AXFR, saved the results to `zt.txt`, verified the file had content, and parsed it.
 
-### Commands used (nameservers)
+### Commands used
 ```bash
 dig @8.8.8.8 +short NS zonetransfer.me
 ```
 
-### Commands used (zone transfer)
+### Commands used
 ```bash
 dig axfr @nsztm1.digi.ninja zonetransfer.me > zt.txt
 dig axfr @nsztm2.digi.ninja zonetransfer.me >> zt.txt
@@ -245,7 +244,7 @@ dig axfr @nsztm2.digi.ninja zonetransfer.me >> zt.txt
 wc -l zt.txt
 ```
 
-### Parse the zone transfer file (teacher's command)
+### Parse the zone transfer file
 ```bash
 cat zt.txt | awk '{print $1"\t\t"$5}' | grep -v ";"
 ```
