@@ -150,7 +150,6 @@ wc -l zt.txt
 2. Right click → **Follow** → **TCP Stream**
 3. Set **"Show data as"** → **ASCII**
 
-📸 **Screenshot:** 
 <img width="749" height="205" alt="image" src="https://github.com/user-attachments/assets/6e81c816-693a-4c6d-bfe1-9d796784b333" />
 <img width="990" height="350" alt="image" src="https://github.com/user-attachments/assets/aace3515-49cd-41d1-a855-9c4f8db37a69" />
 ---
