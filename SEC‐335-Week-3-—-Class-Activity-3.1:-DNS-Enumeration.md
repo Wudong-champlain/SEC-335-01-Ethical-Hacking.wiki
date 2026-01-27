@@ -10,8 +10,8 @@
 
 - [1) GitHub setup from Kali (SSH access so I don't type a password every push)](#1-github-setup-from-kali-ssh-access-so-i-dont-type-a-password-every-push)
 - [2) Deliverable 1 — DNS Enumeration Using Bash (TCP/53 scan)](#2-deliverable-1--dns-enumeration-using-bash-tcp53-scan)
-- [3) DNS Reverse Lookup](#3-dns-reverse-lookup-single-host-test)
-- [4) Deliverable 3 — PTR sweep script](#4-deliverable-3--ptr-sweep-script-dns-resolversh)
+- [3) DNS Reverse Lookup](#3-dns-reverse-lookup)
+- [4) Deliverable 3 — PTR sweep script](#4-deliverable-3--ptr-sweep-script)
 - [5) Deliverable 5 — Find DNS servers using Nmap (TCP/53)](#5-deliverable-5--find-dns-servers-using-nmap-tcp53)
 - [6) Deliverable 6 — Reverse lookups with Nmap (-sL) using a specific DNS server](#6-deliverable-6--reverse-lookups-with-nmap--sl-using-a-specific-dns-server)
 - [7) Zone Transfer demo (zonetransfer.me) + parsing zt.txt](#7-zone-transfer-demo-zonetransferme--parsing-zttxt)
