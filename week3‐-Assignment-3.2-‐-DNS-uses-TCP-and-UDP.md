@@ -85,7 +85,6 @@ nslookup google.com 10.0.17.2
 - Destination port was **53**
 - Protocol showed **DNS query/response**
 
-📸 **Screenshot:**
 <img width="621" height="443" alt="image" src="https://github.com/user-attachments/assets/662bdf2c-44bb-488b-ac41-708b74837b33" />
 
 ---
@@ -108,7 +107,6 @@ nslookup -vc google.com 10.0.17.2
 tcp.port == 53
 ```
 
-📸 **Screenshot:**
 <img width="629" height="266" alt="image" src="https://github.com/user-attachments/assets/7880c62a-38cc-4b2b-ad45-29a8ca29f3e2" />
 
 ---
