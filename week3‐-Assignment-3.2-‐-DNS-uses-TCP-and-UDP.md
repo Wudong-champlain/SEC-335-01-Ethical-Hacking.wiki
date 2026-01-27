@@ -8,7 +8,9 @@
 ---
 
 ## 📋 Table of Contents
-
+- [1) Identify my DNS server (needed because my lab network is 10.0.17.x)](#1-identify-my-dns-server-needed-because-my-lab-network-is-10017x)
+- [2) Nmap scan to check BOTH tcp/53 and udp/53](#2-nmap-scan-to-check-both-tcp53-and-udp53)
+- [3) Wireshark capture for DNS traffic](#3-wireshark-capture-for-dns-traffic)
 - [4) Deliverable 1 — Show DNS over UDP using nslookup](#4-deliverable-1--show-dns-over-udp-using-nslookup)
 - [5) Deliverable 2 — Force DNS over TCP and capture tcp/53 traffic](#5-deliverable-2--force-dns-over-tcp-and-capture-tcp53-traffic)
 - [6) Deliverable 3 — Zone transfer uses TCP (Follow TCP Stream)](#6-deliverable-3--zone-transfer-uses-tcp-follow-tcp-stream)
