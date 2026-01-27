@@ -164,7 +164,7 @@ git push
 
 ---
 
-## 💡 Reflection (Short)
+## 💡 Reflection
 
 This assignment showed me how DNS information can be collected from a Windows machine using PowerShell instead of Kali. The script made it easy to sweep a whole subnet and identify hostnames through PTR records. I also learned how Windows execution policy can block scripts by default, and how to safely change it for my user account. Finally, setting up Git SSH on Windows made it much easier to push lab files to GitHub without repeatedly entering credentials.
 
