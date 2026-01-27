@@ -1,9 +1,5 @@
 # SEC-335 - Assignment 3.1: PowerShell and DNS
 
-[![Lab](https://img.shields.io/badge/Lab-PowerShell_DNS-blue)](https://github.com)
-[![Tool](https://img.shields.io/badge/Tool-PowerShell_%7C_Git-red)](https://github.com)
-[![OS](https://img.shields.io/badge/OS-Windows-green)](https://github.com)
-
 > **Name:** Wu  
 > **System:** Windows (PowerShell)  
 > **Repo:** `SEC-335-01-Ethical-Hacking-Penetration-Testing---Spring-2026-`  
