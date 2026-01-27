@@ -155,7 +155,7 @@ wc -l zt.txt
 <img width="990" height="350" alt="image" src="https://github.com/user-attachments/assets/aace3515-49cd-41d1-a855-9c4f8db37a69" />
 ---
 
-## 💡 Reflection (Short)
+## 💡 Reflection
 
 This lab made it clear why DNS normally uses UDP for speed, but switches to TCP when needed. I verified both protocols by scanning port 53 on my real DNS server (`10.0.17.2`) and then capturing traffic in Wireshark. The `nslookup` test showed normal DNS queries over UDP, and `nslookup -vc` forced TCP so I could see the handshake and DNS response. The zone transfer piece also proved that AXFR data transfers use TCP, which makes sense because it is a larger and more reliable transfer.
 
