@@ -47,7 +47,6 @@ sudo nmap -sC -sV -p- -T4 10.0.5.21 -oN nmap-10.0.5.21.txt
 
 <img width="626" height="316" alt="{1AEC4AD6-DD7A-4EBD-82D2-FDC54F07982C}" src="https://github.com/user-attachments/assets/00fb6a09-5df5-45d7-b523-f28ff9a9a11c" />
 
-📄 Saved file: `nmap-10.0.5.21.txt`
 
 ---
 
@@ -62,7 +61,6 @@ dirb http://10.0.5.21/ /usr/share/wordlists/dirb/common.txt -r -o dirb-common.tx
 
 <img width="625" height="456" alt="{4DB552C4-D866-4112-9782-45898FAB8A25}" src="https://github.com/user-attachments/assets/fa96c8ec-b6e5-45af-9e30-ed23d2de5893" />
 
-📄 Saved file: `dirb-common.txt`
 
 ---
 
