@@ -1,9 +1,4 @@
 # SEC-335 Lab 5.1 - Password Guessing Week 5
-
-[![Lab](https://img.shields.io/badge/Lab-Password_Guessing-blue)](https://github.com)
-[![Tool](https://img.shields.io/badge/Tool-Hydra_%7C_CEWL_%7C_rsmangler-red)](https://github.com)
-[![OS](https://img.shields.io/badge/OS-Kali_Linux-green)](https://github.com)
-
 > **Target server:** `10.0.5.21`  
 > **Shire DNS server:** `10.0.5.202`
 
