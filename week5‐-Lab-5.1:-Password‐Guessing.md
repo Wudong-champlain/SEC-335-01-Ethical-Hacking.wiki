@@ -122,7 +122,7 @@ rsmangler -m 9 -x 12 -f <input-file> > <output-file>
 
 **Why this can be slow:**
 
-This strategy can create a very large combined wordlist. If you then test logins against that large list, it can take many hours or even over a day depending on service speed and rate limiting. However it's good if you're lazy since you cna just run the hydra command in the VM and just come back to it the next day and have the username and password.
+This strategy can create a very large combined wordlist. If you test logins against that full list, it can take many hours or even more than a day, depending on service speed and rate limiting. The upside is that it is low-effort once it starts, since you can run the Hydra command in your VM, let it work in the background, and check back later to see if it found a valid username and password.
 
 **Script: batch_mangle_5_onefile_nosmall.sh**
 ```bash
@@ -191,7 +191,7 @@ chmod +x batch_mangle_5_onefile_nosmall.sh
 
 **Why this can be faster:**
 
-You can test smaller batch files first. If you get a hit early, you can stop instead of testing a huge combined list. This is faster but requires more manual interaction because you choose which batch file to test next.
+You can start by testing the smaller batch files first. If you get a hit early, you can stop without having to work through a huge combined wordlist. This is usually faster overall, but it is more manual because you will generate many mangled batch files and you have to run your Hydra command against each file one at a time until you find a valid password.
 
 **Script: batch_mangle_5_multifile_nosmall.sh**
 ```bash
