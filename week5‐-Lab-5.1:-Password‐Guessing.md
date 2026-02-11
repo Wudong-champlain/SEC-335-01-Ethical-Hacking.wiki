@@ -27,7 +27,7 @@ nslookup 10.0.5.21 10.0.5.202
 
 **Evidence:**
 
-📸 Screenshot showing the command and the hostname returned.
+<img width="374" height="75" alt="{D98946E9-0D77-4EE0-B814-C7165F60151B}" src="https://github.com/user-attachments/assets/ac17046d-2a51-481b-9b97-0896e7d51f47" />
 
 ---
 
@@ -45,7 +45,7 @@ sudo nmap -sC -sV -p- -T4 10.0.5.21 -oN nmap-10.0.5.21.txt
 
 **Evidence:**
 
-📸 Screenshot of command and results
+<img width="626" height="316" alt="{1AEC4AD6-DD7A-4EBD-82D2-FDC54F07982C}" src="https://github.com/user-attachments/assets/00fb6a09-5df5-45d7-b523-f28ff9a9a11c" />
 
 📄 Saved file: `nmap-10.0.5.21.txt`
 
@@ -60,7 +60,7 @@ dirb http://10.0.5.21/ /usr/share/wordlists/dirb/common.txt -r -o dirb-common.tx
 
 **Evidence:**
 
-📸 Screenshot of results
+<img width="625" height="456" alt="{4DB552C4-D866-4112-9782-45898FAB8A25}" src="https://github.com/user-attachments/assets/fa96c8ec-b6e5-45af-9e30-ed23d2de5893" />
 
 📄 Saved file: `dirb-common.txt`
 
@@ -77,7 +77,7 @@ http://10.0.5.21/admin/
 
 **Evidence:**
 
-📸 Screenshot showing the username/password prompt.
+<img width="628" height="232" alt="{9AE9C47C-4492-4E44-B32F-8B6AC9F3340E}" src="https://github.com/user-attachments/assets/dfa7b936-a44b-4b50-b84d-be1a7a0313a3" />
 
 ---
 
@@ -104,12 +104,13 @@ Bio pages contain unique names, places, and proper nouns that people often reuse
 
 ## 🔧 Password mangling rsmangler settings
 
-I used rsmangler to generate password variations within a realistic length range of 9 to 12 characters.
+I used rsmangler to generate password variations that stay in a realistic length range of 9 to 12 characters. When mangling, I recommend working with no more than five base words at a time. Pick five strong, unique words from the bio list, save them into a separate .txt file, and mangle that smaller file. This keeps the output wordlist manageable and makes testing much faster. If you mangle a large list all at once, rsmangler creates a huge number of variations, which can drastically slow down password guessing and may take hours or even more than a day to finish.
 
 **Command format used:**
 ```bash
 rsmangler -m 9 -x 12 -f <input-file> > <output-file>
 ```
+<img width="852" height="450" alt="{166A2E02-D1F2-4AC6-A198-9C2D409608F8}" src="https://github.com/user-attachments/assets/e49aac4e-76b6-4577-ab83-87ccb826e234" />
 
 ### Option 1 — Batch mangling into one output file
 
