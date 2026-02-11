@@ -122,7 +122,7 @@ rsmangler -m 9 -x 12 -f <input-file> > <output-file>
 
 **Why this can be slow:**
 
-This strategy can create a very large combined wordlist. If you then test logins against that large list, it can take many hours or even over a day depending on service speed and rate limiting.
+This strategy can create a very large combined wordlist. If you then test logins against that large list, it can take many hours or even over a day depending on service speed and rate limiting. However it's good if you're lazy since you cna just run the hydra command in the VM and just come back to it the next day and have the username and password.
 
 **Script: batch_mangle_5_onefile_nosmall.sh**
 ```bash
