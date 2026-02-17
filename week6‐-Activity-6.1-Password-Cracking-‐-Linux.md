@@ -1,9 +1,5 @@
 # SEC-335 Lab 6.1 - Cracking Linux Passwords with John the Ripper and Hashcat
 
-[![Lab](https://img.shields.io/badge/Lab-Password_Cracking-blue)](https://github.com)
-[![Tool](https://img.shields.io/badge/Tool-John_%7C_Hashcat-red)](https://github.com)
-[![OS](https://img.shields.io/badge/OS-Kali_Linux-green)](https://github.com)
-
 > **Target:** `bios.shire.local` (`10.0.5.21`)  
 > **Week 6 folder used:** `/home/wu/sec335/week6/`
 
