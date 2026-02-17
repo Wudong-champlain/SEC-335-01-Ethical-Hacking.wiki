@@ -13,11 +13,11 @@
 - [Step 3 - Save excerpts on Kali](#step-3--save-excerpts-on-kali)
 - [Step 4 - Research the hashing algorithm and explain the format](#step-4--research-the-hashing-algorithm-and-explain-the-format)
 - [Step 5 - Extract username, rounds, salt, and hash for Galadriel](#step-5--extract-username-rounds-salt-and-hash-for-galadriel)
-- [Step 6 - Deliverable 5: Reverse engineer the shadow line using Python](#step-6--deliverable-5-reverse-engineer-the-shadow-line-using-python)
+- [Step 6 - Reverse engineer the shadow line using Python](#step-6--deliverable-5-reverse-engineer-the-shadow-line-using-python)
 - [Step 7 - Create an unshadowed file usable by John and Hashcat](#step-7--create-an-unshadowed-file-usable-by-john-and-hashcat)
 - [Step 8 - Crack with John the Ripper](#step-8--crack-with-john-the-ripper)
 - [Step 9 - Crack with Hashcat](#step-9--crack-with-hashcat)
-- [Step 10 - Deliverable 7: Loot list table](#step-10--deliverable-7-loot-list-table)
+- [Step 10 - Loot list table](#step-10--deliverable-7-loot-list-table)
 - [Reflection](#-reflection)
 
 ---
@@ -169,7 +169,7 @@ echo "$LINE" | awk -F'$' '
 
 ---
 
-## 🐍 Step 6 - Deliverable 5: Reverse engineer the shadow line using Python
+## 🐍 Step 6 - Reverse engineer the shadow line using Python
 
 **Goal:** show rounds and salt clearly from Boromir or Galadriel.
 
@@ -187,7 +187,7 @@ nano parse_shadow.py
 ```python
 #!/usr/bin/env python3
 
-user = "galadriel"  # change to boromir if needed
+user = "galadriel" 
 
 with open("etc_shadow.txt", "r", encoding="utf-8") as f:
     for line in f:
@@ -198,8 +198,6 @@ with open("etc_shadow.txt", "r", encoding="utf-8") as f:
             print("full_hash_field:", hash_field)
 
             parts = hash_field.split("$")
-            # Example:
-            # ["", "6", "rounds=1000", "salt", "hash"] OR ["", "6", "salt", "hash"]
 
             algo = parts[1] if len(parts) > 1 else ""
             print("algorithm_id:", algo)
@@ -223,9 +221,9 @@ chmod +x parse_shadow.py
 ./parse_shadow.py
 ```
 
-**Place for screenshot:**
+**screenshot:**
 
-📸 [Screenshot: parse_shadow.py output showing rounds + salt + hash]
+<img width="777" height="137" alt="image" src="https://github.com/user-attachments/assets/37efebfe-3e22-49c6-8c87-76a1d27f09ce" />
 
 ---
 
@@ -316,7 +314,7 @@ hashcat --show -m 1800 unshadowed.txt
 
 ---
 
-## 📊 Step 10 - Deliverable 7: Loot list table
+## 📊 Step 10 - Loot list table
 
 My Deliverable 7 loot list was saved as:
 ```
