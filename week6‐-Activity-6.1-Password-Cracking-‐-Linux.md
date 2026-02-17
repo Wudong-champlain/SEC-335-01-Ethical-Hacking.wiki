@@ -13,11 +13,11 @@
 - [Step 3 - Save excerpts on Kali](#step-3--save-excerpts-on-kali)
 - [Step 4 - Research the hashing algorithm and explain the format](#step-4--research-the-hashing-algorithm-and-explain-the-format)
 - [Step 5 - Extract username, rounds, salt, and hash for Galadriel](#step-5--extract-username-rounds-salt-and-hash-for-galadriel)
-- [Step 6 - Reverse engineer the shadow line using Python](#step-6--deliverable-5-reverse-engineer-the-shadow-line-using-python)
+- [Step 6 - Reverse engineer the shadow line using Python](#step-6--reverse-engineer-the-shadow-line-using-python)
 - [Step 7 - Create an unshadowed file usable by John and Hashcat](#step-7--create-an-unshadowed-file-usable-by-john-and-hashcat)
 - [Step 8 - Crack with John the Ripper](#step-8--crack-with-john-the-ripper)
 - [Step 9 - Crack with Hashcat](#step-9--crack-with-hashcat)
-- [Step 10 - Loot list table](#step-10--deliverable-7-loot-list-table)
+- [Step 10 - Loot list table](#step-10--loot-list-table)
 - [Reflection](#-reflection)
 
 ---
