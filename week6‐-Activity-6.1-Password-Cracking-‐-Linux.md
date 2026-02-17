@@ -73,7 +73,7 @@ ssh peregrin.took@10.0.5.21
 tail -n 3 /etc/passwd
 ```
 
-**Place for screenshot:**
+**screenshot:**
 
 <img width="435" height="81" alt="image" src="https://github.com/user-attachments/assets/b431569a-edc0-4bd0-a6bf-c8b487d13031" />
 
