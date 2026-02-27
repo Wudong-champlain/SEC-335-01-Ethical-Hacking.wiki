@@ -1,9 +1,5 @@
 # SEC-335 Assignment 7.1 - WebShells
 
-[![Lab](https://img.shields.io/badge/Lab-Penetration_Testing-blue)](https://github.com)
-[![Tool](https://img.shields.io/badge/Tool-simple--backdoor.php-red)](https://github.com)
-[![OS](https://img.shields.io/badge/OS-Kali_Linux-green)](https://github.com)
-
 > **Attacker VM:** Kali Linux  
 > **Working directory:** `~/sec335/week7/webshell`
 
