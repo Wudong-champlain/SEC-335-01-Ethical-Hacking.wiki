@@ -261,7 +261,7 @@ weevely>
 weevely> id
 uid=48(apache) gid=48(apache) groups=48(apache)
 
-weevely> whoami
+pippin:/var/www/html/upload $ whoami
 apache
 ```
 
