@@ -1,9 +1,5 @@
 # SEC-335 Lab 8.2 - Reverse Shells
 
-[![Lab](https://img.shields.io/badge/Lab-Reverse_Shells-blue)](https://github.com)
-[![Target](https://img.shields.io/badge/Target-Multiple-red)](https://github.com)
-[![OS](https://img.shields.io/badge/OS-Kali_Linux-green)](https://github.com)
-
 > **Week 8 folder used:** `/home/wu/sec335/week8/`  
 > **Target:** 10.0.5.25 (Pippen), 10.0.17.200 (Rocky), 10.0.17.53 (Windows VM)  
 > **Attacker:** Kali Linux (10.0.17.24)
@@ -369,19 +365,3 @@ uid=351401118(hermione.granger) gid=351400513(domain users) groups=351400513(dom
 - `curl` hanging when hitting a PHP reverse shell is expected — it means the session is active. Killing curl kills the shell.
 
 ---
-
-## 📝 Deliverables Completed
-
-- [x] Bash reverse shell on Rocky Linux
-- [x] Wireshark traffic analysis (Deliverable 1)
-- [x] Reverse shell via Pippen webshell (Deliverable 2)
-- [x] Windows PowerShell reverse shell (Deliverable 3)
-- [x] Python3 reverse shell (Deliverable 4)
-- [x] Troubleshoot FTP filename filtering
-- [x] Verify Defender blocking behavior
-- [x] Confirm shell access on all targets
-
----
-
-**Lab Date:** [Insert Date]  
-**Completion Status:** ✅ All objectives met
