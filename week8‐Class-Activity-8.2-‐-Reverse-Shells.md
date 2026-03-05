@@ -77,9 +77,7 @@ nc -nlvp 4449
 connect to [10.0.17.24] from (UNKNOWN) [10.0.17.200] 60240
 [wu.dong@cyber.local@sec335-rocky ~]$
 ```
-<img width="684" height="60" alt="image" src="https://github.com/user-attachments/assets/dd14f9c1-a8d1-43b6-9183-e8d2ca8e548d" />
-
-<img width="690" height="176" alt="image" src="https://github.com/user-attachments/assets/51338f7a-3b23-4c77-ae72-19b44363b4b5" />
+<img width="1203" height="235" alt="image" src="https://github.com/user-attachments/assets/a2d88640-cfdd-4d92-8a1a-58ef60809aaa" />
 
 ---
 
