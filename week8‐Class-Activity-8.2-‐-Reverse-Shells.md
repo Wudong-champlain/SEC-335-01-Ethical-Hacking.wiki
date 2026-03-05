@@ -190,7 +190,7 @@ Password: (anything)
 ```ftp
 ftp> binary
 ftp> cd upload
-ftp> put .php
+ftp> put wuprs.php
 ftp> ls
 ftp> bye
 ```
