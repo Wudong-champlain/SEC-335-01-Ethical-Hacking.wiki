@@ -328,10 +328,10 @@ The `/etc/passwd` output appeared in the Weevely terminal as expected. However, 
 
 This lab made the stealth difference between the two approaches concrete and immediately visible. Seeing `cmd=cat+/etc/passwd` in plaintext in a Wireshark stream makes it obvious why signature-based IDS systems can trivially catch traditional webshell activity.
 
-Weevely's approach — encoding all communication as standard HTTP POST requests — is significantly more realistic as an attacker tool. To a network monitor, the traffic is indistinguishable from normal web activity. This reinforces a core offensive security principle: the best attacks blend into legitimate traffic patterns.
+Weevely's approach encoding all communication as standard HTTP POST requests is significantly more realistic as an attacker tool. To a network monitor, the traffic is indistinguishable from normal web activity. This reinforces a core offensive security principle: the best attacks blend into legitimate traffic patterns.
 
 The Python 3.13 `telnetlib` removal was an unexpected but realistic obstacle. Diagnosing a missing module error, locating the responsible source file, and patching it in-place is exactly the kind of practical problem-solving that real engagements require. Tools do not always work out of the box.
 
-The failed curl POST upload and the pivot to the Python HTTP server + wget method also reflected real methodology — when one vector is blocked, enumerate alternatives systematically. Being able to use the existing webshell as a downloader to pull your payload from Kali is a solid technique.
+The failed curl POST upload and the pivot to the Python HTTP server + wget method also reflected real methodology when one vector is blocked, enumerate alternatives systematically. Being able to use the existing webshell as a downloader to pull your payload from Kali is a solid technique.
 
 ---
