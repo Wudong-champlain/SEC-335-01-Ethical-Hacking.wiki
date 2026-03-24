@@ -344,19 +344,6 @@ Screenshots taken for:
 
 ---
 
-## 🧠 Key Takeaways
-
-- SQL injection can reveal sensitive database information
-- `ORDER BY` helps determine column count
-- `UNION SELECT` allows data extraction
-- `information_schema` is critical for enumeration
-- `sqlmap` automates exploitation but may require tuning
-- Errors like HTTP 500 can require flags like:
-  - `--hex`
-  - `--technique=U`
-
----
-
 ## 💡 Reflection
 
 This lab demonstrated both manual and automated SQL injection techniques. I learned how to identify column counts, craft UNION queries, and extract sensitive data from a database. Troubleshooting sqlmap errors was an important part of the process, especially understanding how to adjust flags when extraction fails. This lab reinforced how dangerous SQL injection vulnerabilities are and how easily an attacker can access sensitive information if proper protections are not in place.
