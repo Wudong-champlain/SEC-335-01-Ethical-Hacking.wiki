@@ -94,7 +94,13 @@ nano sql-connections/db-creds.inc
 ```php
 
 ```
-
+<?php
+$dbuser ='root';
+$dbpass ='<MY_PASSWORD>';
+$dbname ='security';
+$host = 'localhost';
+$dbname1 = 'challenges';
+?>
 ---
 
 ## ⚙️ Step 4 — Start the Web Application
