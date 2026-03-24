@@ -83,7 +83,7 @@ cd sqli-labs-php7
 
 ---
 
-## ⚙️ Step 3 — Configure Database Credentials
+## ⚙️ Step 3 – Configure Database Credentials
 
 ### File edited
 ```bash
@@ -93,9 +93,10 @@ nano sql-connections/db-creds.inc
 ### Configuration
 ```php
 <?php
-$dbuser ='root';
-$dbpass ='<MY_PASSWORD>';
-$dbname ='security';
+// Give your MySQL connection username and password
+$dbuser = 'root';
+$dbpass = 'yourpassword';
+$dbname = 'security';
 $host = 'localhost';
 $dbname1 = 'challenges';
 ?>
