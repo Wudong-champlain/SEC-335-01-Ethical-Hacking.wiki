@@ -146,7 +146,7 @@ dirb http://10.0.5.28/ /usr/share/wordlists/dirb/common.txt -r -o dirb-common.tx
 
 **Screenshot:**
 
-<img width="756" height="241" alt="image" src="https://github.com/user-attachments/assets/b160de74-7add-4c4d-95c8-71b81e3400d5" />
+<img width="705" height="381" alt="image" src="https://github.com/user-attachments/assets/7cc0104e-896e-45cb-abf8-61ff940e040a" />
 
 ---
 
