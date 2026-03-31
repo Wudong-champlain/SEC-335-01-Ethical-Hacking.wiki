@@ -111,7 +111,7 @@ nmap -sV 10.0.5.28
 
 **Screenshot:**
 
-<img width="1153" height="483" alt="image" src="https://github.com/user-attachments/assets/4de4beee-1677-4b0a-84d8-3ece5951942c" />
+<img width="691" height="303" alt="image" src="https://github.com/user-attachments/assets/d1595319-3f76-4823-82aa-c1176e8be039" />
 
 ---
 
